@@ -4,6 +4,6 @@ Os tipos simples são usados, normalmente, dentro dos tipos complexos.
 
 Os elementos são usados para composição dos tipos.
 
-```
+```javascript
 codigo
-```
+```javascript
