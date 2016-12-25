@@ -1,3 +1,5 @@
+**TODO:** Mostrar como seria um xml que seguisse esse schema
+
 As observações listadas abaixo tem como referência o código desse repositório.
 
 * Com referência a informação do cabeçalho `targetNamespace="http://www.pessoal.com.br/PessoaXMLSchema"`,  
