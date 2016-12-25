@@ -1,4 +1,3 @@
-# Definição
 
 Trata-se de arquivos capazes de descrever o formato que um determinado XML deve ter. 
 
