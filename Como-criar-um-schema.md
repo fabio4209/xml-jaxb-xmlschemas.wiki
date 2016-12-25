@@ -1,6 +1,7 @@
 Essa explicação é baseada no código desse repositório.
 
-* Com referência a informação do cabeçalho `targetNamespace="http://www.pessoal.com.br/PessoaXMLSchema"`, pode-se dizer que as classes java estão localizadas no pacote br.com.pessoal.pessoaxmlschema
+* Com referência a informação do cabeçalho `targetNamespace="http://www.pessoal.com.br/PessoaXMLSchema"`,  
+pode-se dizer que as classes java estão localizadas no pacote br.com.pessoal.pessoaxmlschema
 
 * Os tipos simples são usados, normalmente, dentro dos tipos complexos.   
 Ex.: O tipo "CPF" é um tipo simples que foi criado para ser um elemento do tipo complexo "PessoaFisica".
