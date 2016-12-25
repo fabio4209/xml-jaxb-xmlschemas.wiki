@@ -1,0 +1,1 @@
+Essa explicação é baseada no código desse repositório.
