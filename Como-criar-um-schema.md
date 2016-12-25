@@ -1,4 +1,4 @@
-Essa explicação é baseada no código desse repositório.
+as observações listadas abaixo tem como referência o código desse repositório.
 
 * Com referência a informação do cabeçalho `targetNamespace="http://www.pessoal.com.br/PessoaXMLSchema"`,  
 pode-se dizer que as classes java estão localizadas no pacote br.com.pessoal.pessoaxmlschema
