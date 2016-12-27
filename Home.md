@@ -1,6 +1,12 @@
 * [Definição](https://github.com/fabio4209/xml-jaxb-xmlschemas/wiki/Definicao)
 
-* [Como criar um schema](https://github.com/fabio4209/xml-jaxb-xmlschemas/wiki/Como-criar-um-schema)
+* links de referência:   
+<https://jaxb.java.net/2.2.11/>   
+<http://www.mkyong.com/java/jaxb-hello-world-example/>   
+<https://mvnrepository.com/artifact/com.sun.xml.bind/jaxb-ri/2.2.11>   
+
+
+
 
 
 ***
