@@ -7,12 +7,12 @@ de XML em Java).
 
 ```java
 public static void main(String[] args) {
-PessoaFisica pessoaFisica = new PessoaFisica();
-pessoaFisica.setCpf("12345678909");
-pessoaFisica.setNome("Alexandre Saudate");
-Endereco endereco = new Endereco();
-endereco.setCep("12345-678");
-pessoaFisica.getEndereco().add(endereco);
-JAXB.marshal(pessoaFisica, System.out);
+    PessoaFisica pessoaFisica = new PessoaFisica();
+    pessoaFisica.setCpf("12345678909");
+    pessoaFisica.setNome("Alexandre Saudate");
+    Endereco endereco = new Endereco();
+    endereco.setCep("12345-678");
+    pessoaFisica.getEndereco().add(endereco);
+    JAXB.marshal(pessoaFisica, System.out);
 }
 ´´´ 
