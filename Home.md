@@ -5,8 +5,8 @@
 <http://www.mkyong.com/java/jaxb-hello-world-example/>   
 <https://mvnrepository.com/artifact/com.sun.xml.bind/jaxb-ri/2.2.11>   
 
-
-
+* Dependencias   
+para JDK < 1.6, incluir **“jaxb-api.jar”** e **“jaxb-impl.jar”** no classpath. [link para download da jaxb] (http://jaxb.java.net/)
 
 
 ***
