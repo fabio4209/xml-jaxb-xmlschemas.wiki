@@ -3,7 +3,7 @@
   
 
 ### Dependências   
-para JDK < 1.6, incluir **“jaxb-api.jar”** e **“jaxb-impl.jar”** no classpath. [link para download da jaxb] (http://jaxb.java.net/)
+* para JDK < 1.6, incluir **“jaxb-api.jar”** e **“jaxb-impl.jar”** no classpath. [link para download da jaxb] (http://jaxb.java.net/)
 
 
 ### Referências
