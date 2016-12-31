@@ -10,7 +10,7 @@ Os tipos simples são usados, normalmente, dentro dos tipos complexos.
 Os elementos são usados para composição dos tipos.
 
 ```
-xjc" -d ../java PessoaXMLSchema.xsd
+"C:\Program Files\Java\jdk1.8.0_65\bin\xjc" -d ../java PessoaXMLSchema.xsd
 ```
 
 ------
