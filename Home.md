@@ -4,6 +4,8 @@
     * xml
     * JSON
 
+* [Gerar as classes java a partir do schema (xjc)] ()
+
   
 
 ### Dependências   
