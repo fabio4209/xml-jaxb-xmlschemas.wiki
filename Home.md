@@ -4,7 +4,7 @@
     * xml
     * JSON
 
-* [Gerar as classes java a partir do schema (xjc)] ()
+* [Gerar as classes java a partir do schema (xjc)] (https://github.com/fabio4209/xml-jaxb-xmlschemas/wiki/Gerar-classe-java)
 
   
 
