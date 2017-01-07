@@ -2,8 +2,8 @@
 
 As observações listadas abaixo tem como referência o código desse repositório.
 
-* Com referência a informação do cabeçalho `targetNamespace="http://www.pessoal.com.br/PessoaXMLSchema"`,  
-pode-se dizer que as classes java estão localizadas no pacote br.com.pessoal.pessoaxmlschema
+* Tomando como referência a informação do targetNamespace do cabeçalho `targetNamespace="http://www.pessoal.com.br/PessoaXMLSchema"`,  
+pode-se dizer que as classes java referentes a esse schema estão localizadas no pacote br.com.pessoal.pessoaxmlschema
 
 * Os tipos simples são usados, normalmente, dentro dos tipos complexos.   
 Ex.: O tipo "CPF" é um tipo simples que foi criado para ser um elemento do tipo complexo "PessoaFisica".
@@ -20,9 +20,9 @@ Ex.: O tipo "CPF" é um tipo simples que foi criado para ser um elemento do tipo
 
 A tag de cabeçalho deve conter, obrigatoriamente:
 
-1 - a referência para o XML Schema http://www.w3.org/2001/XMLSchema
+1 - a referência para o XML Schema `http://www.w3.org/2001/XMLSchema`   
 2 - o atributo targetNamespace, que aponta qual deve ser o namespace
-utilizado pelo XML que estiver sendo validado por este XML Schema.
+utilizado pelo XML que estiver sendo validado por este XML Schema.   
 3 - Por convenção, o próprio namespace é referenciado no documento através da declaração
 xmlns:tns, indicando que o prefixo tns poderá ser utilizado no escopo
 deste XML Schema (esse item não é obrigatório)
