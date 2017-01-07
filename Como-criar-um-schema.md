@@ -25,5 +25,30 @@ A tag de cabeçalho deve conter, obrigatoriamente:
 utilizado pelo XML que estiver sendo validado por este XML Schema.   
 3 - Por convenção, o próprio namespace é referenciado no documento através da declaração
 xmlns:tns, indicando que o prefixo tns poderá ser utilizado no escopo
-deste XML Schema (esse item não é obrigatório)
+deste XML Schema (esse item não é obrigatório).   
+4 - A informação se o xml gerado é, ou não, qualificado, `elementFormDefault="qualified"`
 
+
+### elementFormDefault="qualified"
+
+Esta propriedade fica no cabeçalho e diz se o xml gerado a partir do schema incluíra as informações dos namespaces usados
+
+Esse é o xml quando o schema contém `elementFormDefault="qualified"`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pessoaFisica xmlns:ns2="http://www.pessoa.com.br/xml/entidade" id="10">
+    <ns2:nome>Fabio</ns2:nome>
+    <ns2:cpf>689.300.381-15</ns2:cpf>
+</pessoaFisica>
+```
+
+Esse é o xml quando o schema não contém `elementFormDefault="qualified":
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pessoaFisica id="10">
+    <nome>Fabio</nome>
+    <cpf>689.300.381-15</cpf>
+</pessoaFisica>
+```
