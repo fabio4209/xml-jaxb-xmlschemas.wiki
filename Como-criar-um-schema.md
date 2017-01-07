@@ -18,6 +18,14 @@ Ex.: O tipo "CPF" é um tipo simples que foi criado para ser um elemento do tipo
 
 ### Regras para criação do cabeçalho
 
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema" 
+	targetNamespace="http://www.pessoa.com.br/xml/entidade"
+	xmlns:tns="http://www.pessoa.com.br/xml/entidade"
+	elementFormDefault="qualified">
+```
+
 A tag de cabeçalho deve conter, obrigatoriamente:
 
 1 - a referência para o XML Schema `http://www.w3.org/2001/XMLSchema`   
