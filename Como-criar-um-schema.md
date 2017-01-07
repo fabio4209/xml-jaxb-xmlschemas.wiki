@@ -15,6 +15,7 @@ Ex.: O tipo "CPF" é um tipo simples que foi criado para ser um elemento do tipo
 * `type="tns:CPF"`, tns é o namespace definido no cabeçalho.
 
 
+
 ### Regras para criação do cabeçalho
 
 A tag de cabeçalho deve conter, obrigatoriamente:
