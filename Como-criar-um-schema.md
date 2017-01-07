@@ -23,10 +23,10 @@ A tag de cabeçalho deve conter, obrigatoriamente:
 1 - a referência para o XML Schema `http://www.w3.org/2001/XMLSchema`   
 2 - o atributo targetNamespace, que aponta qual deve ser o namespace
 utilizado pelo XML que estiver sendo validado por este XML Schema.   
-3 - Por convenção, o próprio namespace é referenciado no documento através da declaração
+3 - [opcional] Por convenção, o próprio namespace é referenciado no documento através da declaração
 xmlns:tns, indicando que o prefixo tns poderá ser utilizado no escopo
-deste XML Schema (esse item não é obrigatório).   
-4 - A informação se o xml gerado é, ou não, qualificado, `elementFormDefault="qualified"`
+deste XML Schema.   
+4 - [opcional] A informação se o xml gerado é, ou não, qualificado, `elementFormDefault="qualified"`.
 
 
 ### elementFormDefault="qualified"
