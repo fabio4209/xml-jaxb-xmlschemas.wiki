@@ -1,3 +1,5 @@
+_Retirado do livro: REST - CONSTRUA API'S INTELIGENTES DE MANEIRA SIMPLES_
+
 * [Definição](https://github.com/fabio4209/xml-jaxb-xmlschemas/wiki/Definicao)
 
 * Tipos de dados
