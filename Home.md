@@ -1,6 +1,6 @@
 _Retirado do livro: REST - CONSTRUA API'S INTELIGENTES DE MANEIRA SIMPLES_
 
-![](file:///C:/Users/fabio/Desktop/xml-gato-imagem.jpg)
+![x](file:///C:/Users/fabio/Desktop/xml-gato-imagem.jpg)
 
 * [Definição](https://github.com/fabio4209/xml-jaxb-xmlschemas/wiki/Definicao)
 
