@@ -16,5 +16,30 @@ Os elementos são usados para composição dos tipos.
 ------
 Sobre a classe gerada
 
+```java
+@XmlAccessorType(XmlAccessType.FIELD)
+@XmlType(name = "Pessoa", propOrder ={"nome", "endereco"})
+@XmlSeeAlso({PessoaFisica.class})
+
+public abstract class Pessoa{
+
+    @XmlElement(required = true)
+    protected String nome;
+
+    protected List<Endereco> endereco;
+
+    @XmlAttribute(name = "id")
+    protected Long id;
+
+    // getters e setters
+
+}
+```
+
+Como você pode notar, a classe Pessoa é abstrata. Isto é devido ao fato de o tipo
+complexo ter sido declarado tambémcomo abstrato, e as duas coisas são equivalentes
+em cada contexto (isto é, uma classe abstrata não poder ser instanciada, em Java, e
+um tipo complexo não poder ser diretamente utilizado em XML).
+
 * A anotação @XMLAcessorType indica para o JAXB qual o mecanismo a ser
 utilizado para realizar a tradução dos dados para XML.
