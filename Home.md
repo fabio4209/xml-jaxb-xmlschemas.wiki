@@ -1,6 +1,6 @@
 _Retirado do livro: REST - CONSTRUA API'S INTELIGENTES DE MANEIRA SIMPLES_
 
-![x](file:///C:/Users/fabio/Desktop/xml-gato-imagem.jpg)
+TODO: [Marshalling a list of objects](http://howtodoinjava.com/jaxb/jaxb-exmaple-marshalling-and-unmarshalling-list-or-set-of-objects/)
 
 * [Definição](https://github.com/fabio4209/xml-jaxb-xmlschemas/wiki/Definicao)
 
